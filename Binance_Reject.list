@@ -1,0 +1,23 @@
+# NAME: Binance_Reject (Surge - 指向 REJECT / REJECT-DROP)
+# 阻断币安国内免翻墙专线 IP 下发器、国内阿里云反代单机 IP 及 HTTPDNS 绕过，强制回退国际域名通道
+
+# ---------- 币安国内专线 IP 列表下发源 ----------
+DOMAIN,domain-config-1306379396.file.myqcloud.com
+
+# ---------- 阿里 / 腾讯移动端 HTTPDNS 防绕过接口 ----------
+DOMAIN-SUFFIX,httpdns.alicdn.com
+DOMAIN-SUFFIX,httpdns-api.aliyuncs.com
+DOMAIN-SUFFIX,httpdns-sc.aliyuncs.com
+DOMAIN,httpdns.push.tencent.com
+IP-CIDR,203.107.1.0/24,no-resolve
+IP-CIDR,119.29.29.98/31,no-resolve
+
+# ---------- 币安国内阿里云反代单机 IP（逼迫 App 回退国际域名） ----------
+IP-CIDR,47.107.98.27/32,no-resolve
+IP-CIDR,47.107.127.135/32,no-resolve
+IP-CIDR,47.107.32.31/32,no-resolve
+IP-CIDR,47.107.38.4/32,no-resolve
+IP-CIDR,39.108.213.59/32,no-resolve
+IP-CIDR,112.74.86.215/32,no-resolve
+IP-CIDR,112.74.85.187/32,no-resolve
+IP-CIDR,112.74.111.231/32,no-resolve
