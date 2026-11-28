@@ -1,7 +1,5 @@
 # NAME: Binance (Surge)
-# 来源: StricklandF/Filter Binance.list (2026-07-22, Quantumult X 格式) 转换为 Surge 格式
-#       + blackmatrix7/ios_rule_script Binance.list 中独有的条目
-# 已去掉被 DOMAIN-SUFFIX 覆盖的重复 DOMAIN 条目
+# 配合 Binance_Reject.list (REJECT) 使用，确保 App 登录全程走代理通道
 
 # ---------- 主域名 ----------
 DOMAIN-SUFFIX,binance.com
@@ -16,12 +14,19 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.cloud
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binance.click
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binancecnt.com
-DOMAIN,www.binance.click
+DOMAIN-SUFFIX,bnbchain.org
+DOMAIN-SUFFIX,bscscan.com
 
-# ---------- 备用 / 影子域名 ----------
+# ---------- 备用 / 影子调度域名 ----------
+DOMAIN-KEYWORD,suitechsui
+DOMAIN-KEYWORD,marketwebb
+DOMAIN-SUFFIX,mokexapp.com
+DOMAIN-SUFFIX,devfdg.net
+DOMAIN-SUFFIX,bntx.info
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz
 DOMAIN-SUFFIX,binancezh.cc
@@ -49,30 +54,28 @@ DOMAIN-SUFFIX,yingwangtech.mobi
 DOMAIN-SUFFIX,yingwangtech.club
 DOMAIN-SUFFIX,yingwangtech.cc
 
-# ---------- 静态资源 / 日志 ----------
+# ---------- 静态资源 / 追踪日志 ----------
 DOMAIN-SUFFIX,bnbstatic.com
+DOMAIN-SUFFIX,bncstatic.com
 DOMAIN-SUFFIX,bscdnweb.com
 DOMAIN-SUFFIX,bntrace.com
-DOMAIN,public.nftstatic.com
+DOMAIN-SUFFIX,bnc-t.com
+DOMAIN-SUFFIX,nftstatic.com
+DOMAIN,public-1306379396.file.myqcloud.com
+DOMAIN,static-file-1306379396.file.myqcloud.com
 
-# ---------- 登录风控 / 证书 / 云端（登录不走规则多半是缺这些） ----------
-DOMAIN,m.api.forter.com
-DOMAIN,addfd325e6e3.cdn4.forter.com
-DOMAIN,b2d8207c-e08a-45cd-bc97-268da85016d2-addfd325e6e3.cdn.forter.com
+# ---------- 登录风控 / 滑块验证码 / 证书 / 云端 ----------
+DOMAIN-SUFFIX,forter.com
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geevisit.com
 DOMAIN,crt.r2m01.amazontrust.com
 DOMAIN,crt.rootca1.amazontrust.com
 DOMAIN,crt.rootg2.amazontrust.com
 DOMAIN,d3sknckuh1o9tg.cloudfront.net
-DOMAIN,public-1306379396.file.myqcloud.com
-DOMAIN,static-file-1306379396.file.myqcloud.com
-DOMAIN,domain-config-1306379396.file.myqcloud.com
 DOMAIN,bin-prod-new-websocket-alb-1463526464.ap-northeast-1.elb.amazonaws.com
 DOMAIN,aad90d5c0e88c4b4285bd912f64d970d-1403944741.ap-northeast-1.elb.amazonaws.com
 
-# ---------- App 直连 IP ----------
-IP-CIDR,47.107.98.27/32,no-resolve
-IP-CIDR,47.107.127.135/32,no-resolve
-IP-CIDR,47.107.32.31/32,no-resolve
+# ---------- 海外 AWS 加速直连 IP ----------
 IP-CIDR,52.68.117.1/32,no-resolve
 IP-CIDR,35.77.148.188/32,no-resolve
 IP-CIDR,54.150.106.1/32,no-resolve
