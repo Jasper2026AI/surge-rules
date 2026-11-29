@@ -1,0 +1,21 @@
+# NAME: Meta Muse AI (Surge)
+# 建议固定走 US（美国）节点，并置于 Facebook / Global 规则之前
+
+# ---------- Muse 主站与后端接口 ----------
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,museai.com
+
+# ---------- Meta AI 核心底座与认证 ----------
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN,llama.meta.com
+DOMAIN,auth.meta.com
+
+# ---------- Muse 云端沙盒与内容托管 CDN ----------
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+
+# ---------- Meta AI / Muse OHTTP 隐私推理网关 ----------
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
